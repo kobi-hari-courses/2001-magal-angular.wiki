@@ -1,4 +1,4 @@
-## Day 3 - Services, Dependency Injection and async development
+## Module 03 - Services, Dependency Injection and async development
 ### Projects:
 |     |     |
 | --- | --- |
