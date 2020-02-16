@@ -1,4 +1,4 @@
-## Day 4 - Reactive X, Operators, and Server Communication
+## Module 05 - Routing
 ### Projects:
 |     |     |
 | --- | --- |
