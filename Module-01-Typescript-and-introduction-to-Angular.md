@@ -1,4 +1,4 @@
-## Day 1 - Typescript and introduction to Angular
+## Module 01 - Typescript and introduction to Angular
 ### Projects:
 |     |     |
 | --- | --- |
