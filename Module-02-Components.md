@@ -2,9 +2,9 @@
 ### Projects:
 |     |     |
 | --- | --- |
-| [notepad](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2002/notepad) | Demonstrating selection, and components input and output |
-| [pop-quiz-ex1](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2002/pop-quiz-ex1) | The solution to the class exercise practicing components |
-| [fun-with-components](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2002/fun-with-components) | Using ng-content in components |
+| [notepad](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Module%2002/notepad) | Demonstrating selection, and components input and output |
+| [pop-quiz-ex1](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Module%2002/pop-quiz-ex1) | The solution to the class exercise practicing components |
+| [fun-with-components](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Module%2002/fun-with-components) | Using ng-content in components |
 
 ### Componantization of the notepad component
 * We agreed that writing full scale applications in one component is difficult to maintain, which is why angular was built to support multi-component applications
@@ -17,10 +17,10 @@
 * We used the `$event` keyword to access event data
 
 ### Exercise 1 - Pop Quiz
-* See the solution here: [pop-quiz](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2002/pop-quiz-ex1)
+* See the solution here: [pop-quiz](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Module%2002/pop-quiz-ex1)
 
 ### Using ng-content in our components
-* We created the [Fun With Components](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2002/fun-with-components) project. 
+* We created the [Fun With Components](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Module%2002/fun-with-components) project. 
 * We have created an expander component that displays a header and a content, and allows to toggle the content visibility.
 * We used `<ng-content>` to inject the content into the template
 
