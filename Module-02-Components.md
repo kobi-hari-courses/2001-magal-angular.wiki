@@ -1,4 +1,4 @@
-## Day 2 - Components
+## Module 02 - Components
 ### Projects:
 |     |     |
 | --- | --- |
