@@ -4,7 +4,7 @@
 | --- | --- |
 | [hello-typescript](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2001/hello-typescript) | Introduction to typescript |
 | [hello-angular](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2001/hello-typescript) | Introduction to angular files structure, mvvm and binding |
-| [notepad](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2001/notepad) | Deep dive into angular components directives, binding and input, outputs |
+| [notepad](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2001/notepad) | Deep dive into angular components directives, bindings |
 
 
 ### Javascript types and gotchas
