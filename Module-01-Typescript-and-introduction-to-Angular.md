@@ -2,9 +2,9 @@
 ### Projects:
 |     |     |
 | --- | --- |
-| [hello-typescript](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2001/hello-typescript) | Introduction to typescript |
-| [hello-angular](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2001/hello-angular) | Introduction to angular files structure, mvvm and binding |
-| [notepad](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Day%2001/notepad) | Deep dive into angular components directives, bindings |
+| [hello-typescript](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Module%2001/hello-typescript) | Introduction to typescript |
+| [hello-angular](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Module%2001/hello-angular) | Introduction to angular files structure, mvvm and binding |
+| [notepad](https://github.com/kobi2294/Course-012020-Magal-Angular/tree/master/Module%2001/notepad) | Deep dive into angular components directives, bindings |
 
 
 ### Javascript types and gotchas
