@@ -70,11 +70,11 @@ In this step we will implement the edit list view. This view is actually used fo
     - It decides if to call `addList` or `UpdateList` according to the id. 
 ### Step 5 - Lists Page
 In this step we will implement the lists page, that shows when the route is /lists. It will allow the user to navigate to a specific list, or to create a new one
-    - Show all the `TodoList` items. 
-    - Present each list using it's caption and color 
-    - Allow the user to click on it to navigate to the /lists/:id
-    - Add a "Add new List" button. Clicking it navigates to /lists/-1/edit
-    - Create a Guard, that if there are no lists to present, automatically navigates to /lists/-1/edit
+- Show all the `TodoList` items. 
+- Present each list using it's caption and color 
+- Allow the user to click on it to navigate to the /lists/:id
+- Add a "Add new List" button. Clicking it navigates to /lists/-1/edit
+- Create a Guard, that if there are no lists to present, automatically navigates to /lists/-1/edit
 
 ### Step 6 - View List page
 In this step we will present the list viewer page. It will present all the list metadata along with all the items in the list. It will present both completed and uncompleted items but will have a different presentation according to their status. It will also allow the user to mark an item as completed if it is not already so.
